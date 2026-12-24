@@ -4,6 +4,10 @@ Public issue tracker for the Goalie Mom iOS app.
 
 This repository is for bug reports, feature requests, and general feedback. The source code for the app lives in a private repository and is not available here.
 
+## What's New
+
+See [RELEASE_NOTES.md](RELEASE_NOTES.md) for the full running log (latest at the top).
+
 ## How to report an issue
 
 1. Check existing [Issues](https://github.com/RichRoCode/goalie-mom-feedback/issues) to see if your request or bug has already been reported.
