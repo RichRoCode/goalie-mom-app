@@ -25,24 +25,33 @@ Running log of releases. Latest is at the top.
 
 ---
 
-## 3.0.1 (October 2026)
+## 3.2.1 (November 2026)
 
-Initial TestFlight release of the SwiftUI + SwiftData rewrite.
+Initial public release of the SwiftUI + SwiftData rewrite.
 
-### Included
+Goalie Mom helps parents and coaches track youth hockey goalie performance without paper score sheets. Free covers the basics; Premium unlocks unlimited goalies and games.
+
+### Tracking
 - Live game tracking with regulation periods, overtime, and shootout
 - Period navigation by buttons or swipe
-- Track shots, goals, and attempted shots for both teams
+- Track shots, goals, and attempted shots for both teams by period
 - Score display (Us – Them) and shot ratio
 - Undo for the last tracking action
 - Save progress without ending the game, or end and save
 - Edit existing games after they have been saved
-- Games list with independent Goalie / Team / Season filters
-- Stats view with the same filters, SV%, and GAA
-- Freemium model: 1 goalie + 2 games free (higher limits on TestFlight); subscription for unlimited
-- Local persistence with SwiftData
+
+### Stats & Organization
+- Save percentage (SV%) calculated for the period and the overall game
+- Goals-against average (GAA)
+- Games list and Stats view with independent Goalie / Team / Season filters
+- Organize games by goalie, team, and season
+- Game notes
+
+### Sharing & Support
 - Share game summary
 - Help & Support links and email support
+- Local persistence with SwiftData (data stays on device)
+- Freemium: 1 goalie + limited games free; Premium for unlimited
 
 ---
 
