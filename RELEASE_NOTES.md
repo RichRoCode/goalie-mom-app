@@ -25,7 +25,7 @@ Running log of releases. Latest is at the top.
 
 ---
 
-## 3.2.1 (November 2026)
+## 3.1.2 (November 2026)
 
 Initial public release of the SwiftUI + SwiftData rewrite.
 
