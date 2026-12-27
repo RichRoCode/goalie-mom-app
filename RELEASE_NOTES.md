@@ -5,7 +5,7 @@ Running log of releases. Latest is at the top.
 ## 3.2 (in progress)
 
 ### New
-- Period notes in Live Game (sheet, clearly labeled by period)
+- Period notes in Live Game
 - Mid-game goalie switch (Premium)
   - Select an existing goalie or create a new one
   - Automatic note added to the period: “Goalie switch: Previous → New”
@@ -20,8 +20,6 @@ Running log of releases. Latest is at the top.
 - Stats screen shows overall SV% + GAA and per-game SV%
 - App Store review prompt after ending a game
 
-### Removed
-- Default regulation periods setting (always 3)
 
 ---
 
